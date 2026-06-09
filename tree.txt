@@ -1,0 +1,55 @@
+src/
+│
+├── features/
+│   └── products/
+│
+│       ├── pages/
+│       │   └── ProductDetailPage.tsx
+│       │
+│       ├── components/
+│       │   ├── ProductGallery.tsx
+│       │   ├── ProductInfo.tsx
+│       │   ├── ProductPricing.tsx
+│       │   ├── ProductActions.tsx
+│       │   ├── ProductTabs.tsx
+│       │   ├── ProductReviews.tsx
+│       │   ├── Recommendations.tsx
+│       │   ├── RecentlyViewed.tsx
+│       │   └── DeliveryEstimator.tsx
+│       │
+│       ├── hooks/
+│       │   ├── useProduct.ts
+│       │   ├── useReviews.ts
+│       │   ├── useRecommendations.ts
+│       │   ├── useDeliveryEstimate.ts
+│       │   ├── useWishlist.ts
+│       │   └── useCart.ts
+│       │
+│       ├── api/
+│       │   ├── productApi.ts
+│       │   ├── reviewApi.ts
+│       │   ├── recommendationApi.ts
+│       │   ├── deliveryApi.ts
+│       │   ├── wishlistApi.ts
+│       │   └── analyticsApi.ts
+│       │
+│       ├── types/
+│       │   ├── product.ts
+│       │   ├── review.ts
+│       │   ├── recommendation.ts
+│       │   ├── cart.ts
+│       │   └── delivery.ts
+│       │   ├── recentlyViewed.ts
+│       └── utils/
+│           ├── calculatePrice.ts
+│           ├── renderStars.tsx
+│           └── storage.ts
+│
+├── shared/
+│   ├── api/
+│   │   └── httpClient.ts
+│   │
+│   └── components/
+│       ├── ErrorState.tsx
+│       ├── LoadingState.tsx
+│       └── EmptyState.tsx
